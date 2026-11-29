@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --font-sans: var(--font-dm-sans), "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-page: #fafaf8;
+  --color-surface: #eeede9;
+  --color-ink: #111111;
+  --color-charcoal: #1c1c1c;
+  --color-muted-ink: #686866;
+  --color-body-ink: #373735;
+  --color-brand-primary: var(--brand-primary);
+  --color-brand-hover: var(--brand-hover);
+}
+
+:root {
+  --page-bg: #fafaf8;
+  --surface-stone: #eeede9;
+  --ink-primary: #111111;
+  --ink-charcoal: #1c1c1c;
+  --ink-body: #373735;
+  --ink-muted: #686866;
+  --border-subtle: rgba(20, 28, 34, 0.08);
+  --brand-primary: #0d2446;
+  --brand-hover: #1e5aa8;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--page-bg);
+  color: var(--ink-primary);
+}
+
+body {
+  background-color: var(--page-bg);
+  color: var(--ink-primary);
+  font-family: var(--font-dm-sans), "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
